@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Monochrome editorial image placeholder">
+  <rect width="1200" height="1500" fill="#050505"/>
+  <path d="M0 0h1200v1500H0z" fill="#050505"/>
+  <g opacity=".16" stroke="#F5F5F5" stroke-width="1">
+    <path d="M120 0v1500M240 0v1500M360 0v1500M480 0v1500M600 0v1500M720 0v1500M840 0v1500M960 0v1500M1080 0v1500"/>
+    <path d="M0 120h1200M0 240h1200M0 360h1200M0 480h1200M0 600h1200M0 720h1200M0 840h1200M0 960h1200M0 1080h1200M0 1200h1200M0 1320h1200"/>
+  </g>
+  <circle cx="790" cy="430" r="280" fill="#D8FF7C" opacity=".18"/>
+  <circle cx="790" cy="430" r="180" fill="#D8FF7C" opacity=".12"/>
+  <path d="M240 1040c180-320 300-480 520-560 118-43 230-44 344-12v1032H240z" fill="#F5F5F5" opacity=".08"/>
+  <path d="M306 1140c160-250 276-372 462-440 102-37 202-43 320-16v816H306z" fill="#F5F5F5" opacity=".1"/>
+  <text x="76" y="1360" fill="#F5F5F5" font-family="Arial, sans-serif" font-size="36" letter-spacing="10" opacity=".78">IMAGE PLACEHOLDER</text>
+  <text x="76" y="1412" fill="#8A8A8A" font-family="Arial, sans-serif" font-size="18" letter-spacing="7">REPLACE WITH PHOTOGRAPHY</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" role="img" aria-label="Photography placeholder">
+  <rect width="1000" height="1200" fill="#050505"/>
+  <path d="M0 760c190-160 344-234 520-236 172-2 296 74 480 70v606H0z" fill="#F5F5F5" opacity=".08"/>
+  <circle cx="690" cy="314" r="170" fill="#D8FF7C" opacity=".16"/>
+  <circle cx="690" cy="314" r="74" fill="#D8FF7C" opacity=".18"/>
+  <g stroke="#F5F5F5" stroke-width="1" opacity=".12">
+    <path d="M100 0v1200M250 0v1200M400 0v1200M550 0v1200M700 0v1200M850 0v1200"/>
+    <path d="M0 150h1000M0 300h1000M0 450h1000M0 600h1000M0 750h1000M0 900h1000M0 1050h1000"/>
+  </g>
+  <text x="64" y="1084" fill="#F5F5F5" font-family="Arial, sans-serif" font-size="30" letter-spacing="8">PHOTOGRAPHY</text>
+</svg>

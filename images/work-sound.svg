@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" role="img" aria-label="Sound design placeholder">
+  <rect width="1000" height="1200" fill="#050505"/>
+  <g fill="none" stroke="#D8FF7C" opacity=".32">
+    <circle cx="500" cy="520" r="90"/>
+    <circle cx="500" cy="520" r="170"/>
+    <circle cx="500" cy="520" r="270"/>
+    <circle cx="500" cy="520" r="390"/>
+  </g>
+  <g fill="#F5F5F5" opacity=".12">
+    <rect x="190" y="840" width="34" height="160"/>
+    <rect x="280" y="740" width="34" height="260"/>
+    <rect x="370" y="650" width="34" height="350"/>
+    <rect x="460" y="790" width="34" height="210"/>
+    <rect x="550" y="590" width="34" height="410"/>
+    <rect x="640" y="710" width="34" height="290"/>
+    <rect x="730" y="810" width="34" height="190"/>
+  </g>
+  <g stroke="#F5F5F5" stroke-width="1" opacity=".1">
+    <path d="M100 0v1200M250 0v1200M400 0v1200M550 0v1200M700 0v1200M850 0v1200"/>
+    <path d="M0 150h1000M0 300h1000M0 450h1000M0 600h1000M0 750h1000M0 900h1000M0 1050h1000"/>
+  </g>
+  <text x="64" y="1100" fill="#F5F5F5" font-family="Arial, sans-serif" font-size="30" letter-spacing="8">SOUND DESIGN</text>
+</svg>

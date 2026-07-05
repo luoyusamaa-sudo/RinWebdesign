@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+
+# Local environment
+.env
+.env.*
+
+# Unused placeholder assets
+music/placeholder.wav

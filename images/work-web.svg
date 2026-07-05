@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" role="img" aria-label="Web design placeholder">
+  <rect width="1000" height="1200" fill="#050505"/>
+  <rect x="112" y="180" width="776" height="520" fill="#F5F5F5" opacity=".08"/>
+  <rect x="156" y="238" width="330" height="58" fill="#D8FF7C" opacity=".34"/>
+  <rect x="156" y="348" width="688" height="2" fill="#F5F5F5" opacity=".24"/>
+  <rect x="156" y="430" width="500" height="2" fill="#F5F5F5" opacity=".18"/>
+  <rect x="156" y="512" width="610" height="2" fill="#F5F5F5" opacity=".18"/>
+  <rect x="112" y="784" width="320" height="236" fill="#F5F5F5" opacity=".07"/>
+  <rect x="480" y="784" width="408" height="236" fill="#F5F5F5" opacity=".07"/>
+  <g stroke="#F5F5F5" stroke-width="1" opacity=".11">
+    <path d="M125 0v1200M250 0v1200M375 0v1200M500 0v1200M625 0v1200M750 0v1200M875 0v1200"/>
+    <path d="M0 125h1000M0 250h1000M0 375h1000M0 500h1000M0 625h1000M0 750h1000M0 875h1000M0 1000h1000"/>
+  </g>
+  <text x="64" y="1100" fill="#F5F5F5" font-family="Arial, sans-serif" font-size="30" letter-spacing="8">WEB DESIGN</text>
+</svg>
